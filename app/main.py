@@ -163,6 +163,8 @@ def app_hours(lid):
                 date = dates[from_date]
                 if 'status' in date:
                     response['status'] = date['status']
+                if 'text' in date:
+                    response['text'] = date['text']
                 if 'hours' in date:
                     hours = date['hours']
                     for hour in hours:

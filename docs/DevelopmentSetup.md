@@ -59,7 +59,7 @@ $ cp env-template .env
 To start the app:
 
 ```bash
-$ fastapi dev main.py 
+$ fastapi dev app/main.py 
 ```
 
 ## Code Style

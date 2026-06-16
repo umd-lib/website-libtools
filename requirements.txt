@@ -5,3 +5,4 @@ requests-oauthlib==2.0.0
 pytz==2025.1
 cachetools==5.5.2
 fastapi[standard]==0.115.11
+tzdata==2025.1
